@@ -1,26 +1,144 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root,
+:root[data-theme="light"] {
+  /* --------------- LIGHT MODE COLOR TOKENS --------------- */
+
+  /* Headings and Text */
+  --heading-text-primary: #171717;
+  --heading-text-secondary: #3f3f46;
+  --heading-text-muted: #71717a;
+
+  /* Background */
+  --background-page: #ffffff;
+  --background-surface: #f8fafc;
+  --background-elevated: #ffffff;
+
+  /* Design (icons, lines, borders, etc.) */
+  --design-icon: #18181b;
+  --design-line: #e4e4e7;
+  --design-border: #d4d4d8;
+
+  /* States (active, hover, disabled, etc.) */
+  --state-active: #0f172a;
+  --state-hover: #334155;
+  --state-disabled: #a1a1aa;
+}
+
+:root[data-theme="dark"] {
+  /* --------------- DARK MODE COLOR TOKENS --------------- */
+
+  /* Headings and Text */
+  --heading-text-primary: #ededed;
+  --heading-text-secondary: #d4d4d8;
+  --heading-text-muted: #a1a1aa;
+
+  /* Background */
+  --background-page: #0a0a0a;
+  --background-surface: #111827;
+  --background-elevated: #18181b;
+
+  /* Design (icons, lines, borders, etc.) */
+  --design-icon: #fafafa;
+  --design-line: #27272a;
+  --design-border: #3f3f46;
+
+  /* States (active, hover, disabled, etc.) */
+  --state-active: #f8fafc;
+  --state-hover: #cbd5e1;
+  --state-disabled: #737373;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Font variables from app/layout.tsx */
+  --font-title: var(--font-caprasimo);
+  --font-sans: var(--font-ibm-plex-mono);
+  --font-mono: var(--font-ibm-plex-mono);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* --------------- TYPOGRAPHY TOKENS --------------- */
+
+  /* Headings */
+  --text-title: 6.3125rem;
+  --text-title--line-height: 1.25;
+  --text-title--letter-spacing: 0em;
+  --text-title--font-weight: 400;
+  --text-title--font-family: var(--font-title);
+
+  --text-heading-1: 4.75rem;
+  --text-heading-1--line-height: 1.25;
+  --text-heading-1--letter-spacing: 0em;
+  --text-heading-1--font-weight: 400;
+  --text-heading-1--font-family: var(--font-sans);
+
+  --text-heading-2: 3.5625rem;
+  --text-heading-2--line-height: 1.25;
+  --text-heading-2--letter-spacing: 0em;
+  --text-heading-2--font-weight: 400;
+  --text-heading-2--font-family: var(--font-sans);
+
+  --text-heading-3: 2.6875rem;
+  --text-heading-3--line-height: 1.25;
+  --text-heading-3--letter-spacing: 0em;
+  --text-heading-3--font-weight: 400;
+  --text-heading-3--font-family: var(--font-sans);
+
+  --text-heading-4: 2rem;
+  --text-heading-4--line-height: 1.25;
+  --text-heading-4--letter-spacing: 0em;
+  --text-heading-4--font-weight: 400;
+  --text-heading-4--font-family: var(--font-sans);
+
+  --text-heading-5: 1.5rem;
+  --text-heading-5--line-height: 1.25;
+  --text-heading-5--letter-spacing: 0em;
+  --text-heading-5--font-weight: 400;
+  --text-heading-5--font-family: var(--font-sans);
+
+  /* Body Text */
+  --text-regular: 1.125rem;
+  --text-regular--line-height: 1.25;
+  --text-regular--letter-spacing: 0em;
+  --text-regular--font-weight: 400;
+  --text-regular--font-family: var(--font-sans);
+
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.25;
+  --text-small--letter-spacing: 0em;
+  --text-small--font-weight: 400;
+  --text-small--font-family: var(--font-sans);
+
+  --text-xsmall: 0.625rem;
+  --text-xsmall--line-height: 1.25;
+  --text-xsmall--letter-spacing: 0em;
+  --text-xsmall--font-weight: 400;
+  --text-xsmall--font-family: var(--font-sans);
+
+  /* --------------- CODE TOKENS --------------- */
+
+  /* Headings and Text */
+  --color-heading-primary: var(--heading-text-primary);
+  --color-heading-secondary: var(--heading-text-secondary);
+  --color-text-muted: var(--heading-text-muted);
+  --color-foreground: var(--heading-text-primary);
+
+  /* Background */
+  --color-background: var(--background-page);
+  --color-background-surface: var(--background-surface);
+  --color-background-elevated: var(--background-elevated);
+
+  /* Design (icons, lines, borders, etc.) */
+  --color-design-icon: var(--design-icon);
+  --color-design-line: var(--design-line);
+  --color-design-border: var(--design-border);
+
+  /* States (active, hover, disabled, etc.) */
+  --color-state-active: var(--state-active);
+  --color-state-hover: var(--state-hover);
+  --color-state-disabled: var(--state-disabled);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background-page);
+  color: var(--heading-text-primary);
+  font-family: var(--font-ibm-plex-mono), monospace;
 }
