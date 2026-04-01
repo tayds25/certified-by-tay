@@ -7,8 +7,8 @@
   /* Headings */
   --heading-text: #fef3e3;
 
-  /* Text */
-  --text-regular: #282828;
+  /* Body Text */
+  --text-body: #282828;
   --text-tooltip: #bcbcbc;
 
   /* Background */
@@ -32,8 +32,8 @@
   /* Headings */
   --heading-text: #fef3e3;
 
-  /* Text */
-  --text-regular: #fef3e3;
+  /* Body Text */
+  --text-body: #fef3e3;
   --text-tooltip: #bcbcbc;
 
   /* Background */
@@ -117,11 +117,30 @@
 
   /* --------------- CODE TOKENS --------------- */
 
+  /* Headings */
+  --color-heading-text: var(--heading-text);
 
+  /* Body Text */
+  --color-text-body: var(--text-body);
+  --color-text-tooltip: var(--text-tooltip);
+
+  /* Background */
+  --color-background: var(--background-page);
+  --color-background-header: var(--background-header);
+  --color-background-footer: var(--background-footer);
+  --color-background-button: var(--background-button);
+
+  /* Design (icons, lines, borders, etc.) */
+  --color-design-icon: var(--design-icon);
+  --color-design-line: var(--design-line);
+  --color-design-mode-icon: var(--design-mode-icon);
+
+  /* States (active, hover, disabled, etc.) */
+  --color-state-active: var(--state-active);
 }
 
 body {
   background: var(--background-page);
-  color: var(--text-regular);
+  color: var(--text-body);
   font-family: var(--font-ibm-plex-mono), monospace;
 }
