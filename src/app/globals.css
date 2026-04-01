@@ -4,49 +4,51 @@
 :root[data-theme="light"] {
   /* --------------- LIGHT MODE COLOR TOKENS --------------- */
 
-  /* Headings and Text */
-  --heading-text-primary: #171717;
-  --heading-text-secondary: #3f3f46;
-  --heading-text-muted: #71717a;
+  /* Headings */
+  --heading-text: #fef3e3;
+
+  /* Text */
+  --text-regular: #282828;
+  --text-tooltip: #bcbcbc;
 
   /* Background */
-  --background-page: #ffffff;
-  --background-surface: #f8fafc;
-  --background-elevated: #ffffff;
+  --background-page: #fef3e3;
+  --background-header: #657c6a;
+  --background-footer: #ebe4da;
+  --background-button: #f6f8f6;
 
   /* Design (icons, lines, borders, etc.) */
-  --design-icon: #18181b;
-  --design-line: #e4e4e7;
-  --design-border: #d4d4d8;
+  --design-icon: #1e1e1e;
+  --design-line: #1e1e1e;
+  --design-mode-icon: #fef3e3;
 
   /* States (active, hover, disabled, etc.) */
-  --state-active: #0f172a;
-  --state-hover: #334155;
-  --state-disabled: #a1a1aa;
+  /* --state-active: #0f172a; */
 }
 
 :root[data-theme="dark"] {
   /* --------------- DARK MODE COLOR TOKENS --------------- */
 
-  /* Headings and Text */
-  --heading-text-primary: #ededed;
-  --heading-text-secondary: #d4d4d8;
-  --heading-text-muted: #a1a1aa;
+  /* Headings */
+  --heading-text: #fef3e3;
+
+  /* Text */
+  --text-regular: #fef3e3;
+  --text-tooltip: #bcbcbc;
 
   /* Background */
-  --background-page: #0a0a0a;
-  --background-surface: #111827;
-  --background-elevated: #18181b;
+  --background-page: #1e1e1e;
+  --background-header: #232b25;
+  --background-footer: #303030;
+  --background-button: #1e1e1e;
 
   /* Design (icons, lines, borders, etc.) */
-  --design-icon: #fafafa;
-  --design-line: #27272a;
-  --design-border: #3f3f46;
+  --design-icon: #fef3e3;
+  --design-line: #585858;
+  --design-mode-icon: #fef3e3;
 
   /* States (active, hover, disabled, etc.) */
-  --state-active: #f8fafc;
-  --state-hover: #cbd5e1;
-  --state-disabled: #737373;
+  /* --state-active: #0f172a; */
 }
 
 @theme inline {
@@ -115,30 +117,11 @@
 
   /* --------------- CODE TOKENS --------------- */
 
-  /* Headings and Text */
-  --color-heading-primary: var(--heading-text-primary);
-  --color-heading-secondary: var(--heading-text-secondary);
-  --color-text-muted: var(--heading-text-muted);
-  --color-foreground: var(--heading-text-primary);
 
-  /* Background */
-  --color-background: var(--background-page);
-  --color-background-surface: var(--background-surface);
-  --color-background-elevated: var(--background-elevated);
-
-  /* Design (icons, lines, borders, etc.) */
-  --color-design-icon: var(--design-icon);
-  --color-design-line: var(--design-line);
-  --color-design-border: var(--design-border);
-
-  /* States (active, hover, disabled, etc.) */
-  --color-state-active: var(--state-active);
-  --color-state-hover: var(--state-hover);
-  --color-state-disabled: var(--state-disabled);
 }
 
 body {
   background: var(--background-page);
-  color: var(--heading-text-primary);
+  color: var(--text-regular);
   font-family: var(--font-ibm-plex-mono), monospace;
 }
