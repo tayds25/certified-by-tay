@@ -7,13 +7,13 @@ import Logo_Light from "../../assets/Logo_Light.svg";
 import Logo_Dark from "../../assets/Logo_Dark.svg";
 
 export type NavBarProps = {
-	brand?: ReactNode;
+	logo?: ReactNode;
 	links?: { label: string; href: string }[];
 	className?: string;
 };
 
 export default function NavBar({
-	brand = <Link href="/">
+	logo = <Link href="/">
                 <Image
                     src={Logo_Light}
                     alt="Certified by Tay"
@@ -29,7 +29,7 @@ export default function NavBar({
 }: NavBarProps) {
 	return (
 		<nav className={`${className}`}>
-			<div>{brand}</div>
+			<div>{logo}</div>
 			<ul className="flex gap-6">
 				{links.map((link) => (
 					<li key={link.href}>
