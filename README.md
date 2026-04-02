@@ -32,9 +32,9 @@ src/
 │       └── [slug]/page.tsx
 │
 ├── components/             # React Components
-│   └── features/           # Domain-specific components (ResourceCard, CategoryFilter)
+│   ├── features/           # Domain-specific components (ResourceCard, CategoryFilter)
 │   ├── layout/             # Global layout elements (Navbar, Footer)
-│   ├── ui/                 # Reusable base components (Buttons, Cards, Badges)
+│   └── ui/                 # Reusable base components (Buttons, Cards, Badges)
 │
 ├── db/                     # Data Layer
 │   ├── index.ts            # Neon connection and Drizzle initialization
