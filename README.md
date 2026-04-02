@@ -31,6 +31,8 @@ src/
 │   └── resources/          # Dynamic routes for individual resource pages
 │       └── [slug]/page.tsx
 │
+├── assets/                 # Static assets
+│
 ├── components/             # React Components
 │   ├── features/           # Domain-specific components (ResourceCard, CategoryFilter)
 │   ├── layout/             # Global layout elements (Navbar, Footer)
