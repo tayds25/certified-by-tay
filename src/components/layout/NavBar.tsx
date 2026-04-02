@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { ReactNode } from "react";
 
 // Assets
@@ -12,7 +13,14 @@ export type NavBarProps = {
 };
 
 export default function NavBar({
-	brand = <Link href="/"><Logo_Light /></Link>,
+	brand = <Link href="/">
+                <Image
+                    src={Logo_Light}
+                    alt="Certified by Tay"
+                    priority
+                    style={{ height: 70, width: 70 }}
+                />
+            </Link>,
 	links = [
 		{ label: "Websites", href: "/websites" },
 		{ label: "About", href: "/about" },
