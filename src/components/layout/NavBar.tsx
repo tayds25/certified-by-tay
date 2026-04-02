@@ -1,6 +1,10 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+// Assets
+import Logo_Light from "../../assets/Logo_Light.svg";
+import Logo_Dark from "../../assets/Logo_Dark.svg";
+
 export type NavBarProps = {
 	brand?: ReactNode;
 	links?: { label: string; href: string }[];
@@ -8,16 +12,15 @@ export type NavBarProps = {
 };
 
 export default function NavBar({
-	brand = <Link href="/">Brand</Link>,
+	brand = <Link href="/"><Logo_Light /></Link>,
 	links = [
-		{ label: "Home", href: "/" },
+		{ label: "Websites", href: "/websites" },
 		{ label: "About", href: "/about" },
-		{ label: "Contact", href: "/contact" },
 	],
-	className = "",
+	className = "w-full border-b px-4 py-3 flex items-center justify-between bg-(--color-background-header)",
 }: NavBarProps) {
 	return (
-		<nav className={`w-full border-b px-4 py-3 flex items-center justify-between bg-white ${className}`}>
+		<nav className={`${className}`}>
 			<div>{brand}</div>
 			<ul className="flex gap-6">
 				{links.map((link) => (
