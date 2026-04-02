@@ -32,9 +32,9 @@ src/
 │       └── [slug]/page.tsx
 │
 ├── components/             # React Components
+│   └── features/           # Domain-specific components (ResourceCard, CategoryFilter)
 │   ├── layout/             # Global layout elements (Navbar, Footer)
 │   ├── ui/                 # Reusable base components (Buttons, Cards, Badges)
-│   └── features/           # Domain-specific components (ResourceCard, CategoryFilter)
 │
 ├── db/                     # Data Layer
 │   ├── index.ts            # Neon connection and Drizzle initialization
@@ -42,7 +42,4 @@ src/
 │   └── queries.ts          # Reusable database fetch functions
 │
 ├── lib/                    # Utilities and Helpers
-│   ├── utils.ts            # Formatting functions, class mergers
-│   └── constants.ts        # Static data and configuration
-│
-└── types/                  # Global TypeScript Definitions
+    └── utils.ts            # Formatting functions, class mergers
